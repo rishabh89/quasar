@@ -22,7 +22,7 @@
     "autoprefixer": "^10.4.20",
     "eslint": "^8.57.0",
     "eslint-config-quasar": "workspace:*",
-    "postcss": "^8.4.45",
+    "postcss": "^8.5.10",
     "vite-plugin-checker": "^0.7.2"
   },
   "engines": {
